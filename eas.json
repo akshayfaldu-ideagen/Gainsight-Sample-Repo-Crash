@@ -1,0 +1,36 @@
+{
+    "build": {
+      "development": {
+        "developmentClient": true,
+        "distribution": "internal",
+        "android": {
+          "buildType": "apk"
+        }
+      },
+      "preview": {
+        "android": {
+          "buildType": "apk"
+        }
+      },
+      "preview2": {
+        "android": {
+          "gradleCommand": ":app:assembleRelease"
+        }
+      },
+      "preview3": {
+        "developmentClient": true
+      },
+      "production": {
+        "android": {
+          "image": "ubuntu-22.04-jdk-17-ndk-r26b"
+        },
+        "ios": {
+          "image": "macos-sequoia-15.5-xcode-16.4"
+        }
+      }
+    },
+    "cli": {
+      "promptToConfigurePushNotifications": false,
+      "appVersionSource": "local"
+    }
+  }

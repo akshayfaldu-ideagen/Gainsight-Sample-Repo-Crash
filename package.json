@@ -9,10 +9,18 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@gainsight-px/react-native-gainsight-px": "^1.12.4",
     "expo": "~54.0.25",
     "expo-status-bar": "~3.0.8",
     "react": "19.1.0",
     "react-native": "0.81.5"
+  },
+  "expo": {
+    "autolinking": {
+      "exclude": [
+        "@gainsight-px/react-native-gainsight-px"
+      ]
+    }
   },
   "devDependencies": {
     "@types/react": "~19.1.0",
